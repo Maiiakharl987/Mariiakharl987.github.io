@@ -1,0 +1,59 @@
+
+body {
+  background-color: #FFEEEE;
+  font-family: Georgia, serif;
+}
+
+
+h1, h2 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+h1 {
+  background-image: url("images/cat.png");
+  background-repeat: no-repeat;
+  background-position: left center;
+  min-height: 100px;
+  padding-left: 110px;
+  display: flex;
+  align-items: center;
+}
+
+
+
+h2 {
+  color: #800000;
+}
+
+
+.latin {
+  font-style: italic;
+  color: #800000;
+}
+
+
+p {
+  text-indent: 30px;
+}
+
+
+p.author {
+  font-style: italic;
+  text-indent: 0;
+}
+
+
+p.quote {
+  background-color: #FEFEE2;
+  text-indent: 0;
+  width: 50%;
+  margin: 0 30px 10px 30px;
+  border: 1px dotted #000000;
+  padding: 10px;
+}
+
+/* Пункт 11: красный цвет ссылок внутри абзаца author при наведении */
+p.author a:hover {
+  color: red;
+}
