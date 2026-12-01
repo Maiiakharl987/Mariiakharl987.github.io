@@ -1,36 +1,236 @@
 ﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <title>Про кошек</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookVerse — Книги по жанрам</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <h1>Про кошек</h1>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">Book<span>Verse</span></div>
+            <nav class="nav">
+                <a href="#detective">Детектив</a>
+                <a href="#comedy">Комедия</a>
+                <a href="#drama">Драма</a>
+                <a href="#thriller">Триллер</a>
+                <a href="#romance">Роман</a>
+            </nav>
+        </div>
+    </header>
 
-  <h2>Введение</h2>
-  <p>Кошка — это домашнее животное, одно из наиболее популярных (наряду с собакой) «животных-компаньонов».</p>
-  <p>С точки зрения современной биологической систематики домашняя кошка (<span class="latin">Felis silvestris catus</span>) является подвидом лесной кошки (<span class="latin">Felis silvestris</span>).</p>
-  <p>В настоящее время в мире насчитывается около 600 млн домашних кошек, выведено около 200 пород кошек, от длинношёрстных (персидская кошка) до лишённых шерсти (сфинксы), признанных и зарегистрированных различными фелинологическими организациями.</p>
-  <p>На протяжении 10 000 лет кошки ценятся человеком, в том числе, за способность охотиться на грызунов и других домашних вредителей.</p>
+    <section class="hero">
+        <div class="container">
+            <h1>Литературный гид по жанрам</h1>
+            <p>Лучшие произведения русской и зарубежной литературы: по две культовые книги в каждом из пяти жанров.</p>
+        </div>
+    </section>
 
-  <h2>Происхождение слова «кошка»</h2>
-  <p>В русском языке слово «кошка» означает либо представителя биологического подвида <span class="latin">Felis silvestris catus</span> вообще, независимо от пола, либо самку этого подвида. Самца называют котом, а детёныша кошки — котёнок (множественное число: котята). Слово кошка в русском языке является уменьшительным от древне-русского слова «котъка», которое в свою очередь происходит от существительного «кот». Скорее всего является заимствованием из латинского <span class="latin">cattus</span> («дикая кошка»).</p>
+    <main class="container">
 
-  <h2>Высказывания о кошках</h2>
+        <!-- ЖАНР 1: ДЕТЕКТИВ -->
+        <section id="detective" class="genre-section">
+            <h2 class="section-title">Детектив</h2>
+            <div class="books-grid">
 
-  <p class="author"><a href="https://wikipedia.org" target="_blank">Бернард Шоу</a>:</p>
-  <p class="quote">Человек культурен настолько, насколько он способен понять кошку.</p>
+                <article class="book-card">
+                    <div class="cover-box">
+                        <span class="origin-badge ru">Русская</span>
+                        <img src="images/azazel.jpg" alt="Азазель">
+                    </div>
+                    <div class="book-info">
+                        <div class="author">Борис Акунин • 1998</div>
+                        <h3>Азазель</h3>
+                        <p class="desc">Юный чиновник Эраст Фандорин расследует загадочное самоубийство богатого студента в Москве 1876 года.</p>
+                        <div class="book-footer">
+                            <span class="rating">★ 8.7</span>
+                            <span class="pages">256 стр.</span>
+                        </div>
+                    </div>
+                </article>
 
-  <p class="author"><a href="https://wikipedia.org" target="_blank">Мишель Монтень</a>:</p>
-  <p class="quote">Когда мы с кошкой играем, еще вопрос, кто с кем играет: я с ней или она со мной.</p>
+                <article class="book-card">
+                    <div class="cover-box">
+                        <span class="origin-badge foreign">Иностранная</span>
+                        <img src="images/orient-express.jpg" alt="Убийство в Восточном экспрессе">
+                    </div>
+                    <div class="book-info">
+                        <div class="author">Агата Кристи • 1934</div>
+                        <h3>Убийство в Восточном экспрессе</h3>
+                        <p class="desc">Знаменитый сыщик Эркюль Пуаро расследует убийство в поезде, застрявшем в снегах, где под подозрением каждый пассажир.</p>
+                        <div class="book-footer">
+                            <span class="rating">★ 9.1</span>
+                            <span class="pages">320 стр.</span>
+                        </div>
+                    </div>
+                </article>
 
-  <p class="author"><a href="https://wikipedia.org" target="_blank">Уинстон Черчилль</a>:</p>
-  <p class="quote">Я люблю свиней. Собаки смотрят на нас снизу вверх. Кошки смотрят на нас сверху вниз. Свиньи обращаются с нами, как с равными.</p>
+            </div>
+        </section>
 
-  <p class="author"><a href="https://wikipedia.org" target="_blank">Мигель Сервантес</a>:</p>
-  <p class="quote">Затравленный и прижатый к стене кот превращается в тигра.</p>
+        <!-- ЖАНР 2: КОМЕДИЯ -->
+        <section id="comedy" class="genre-section">
+            <h2 class="section-title">Комедия</h2>
+            <div class="books-grid">
+
+                <article class="book-card">
+                    <div class="cover-box">
+                        <span class="origin-badge ru">Русская</span>
+                        <img src="images/twelve-chairs.jpg" alt="Двенадцать стульев">
+                    </div>
+                    <div class="book-info">
+                        <div class="author">И. Ильф, Е. Петров • 1928</div>
+                        <h3>Двенадцать стульев</h3>
+                        <p class="desc">Авантюрист Остап Бендер и бывший предводитель дворянства отправляются на поиски фамильных бриллиантов.</p>
+                        <div class="book-footer">
+                            <span class="rating">★ 9.3</span>
+                            <span class="pages">416 стр.</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card">
+                    <div class="cover-box">
+                        <span class="origin-badge foreign">Иностранная</span>
+                        <img src="images/hitchhiker.jpg" alt="Автостопом по галактике">
+                    </div>
+                    <div class="book-info">
+                        <div class="author">Дуглас Адамс • 1979</div>
+                        <h3>Автостопом по галактике</h3>
+                        <p class="desc">Абсурдные и смешные космические приключения землянина Артура Дента после того, как Землю снесли ради космической трассы.</p>
+                        <div class="book-footer">
+                            <span class="rating">★ 8.9</span>
+                            <span class="pages">352 стр.</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ЖАНР 3: ДРАМА -->
+        <section id="drama" class="genre-section">
+            <h2 class="section-title">Драма</h2>
+            <div class="books-grid">
+
+                <article class="book-card">
+                    <div class="cover-box">
+                        <span class="origin-badge ru">Русская</span>
+                        <img src="images/crime-punishment.jpg" alt="Преступление и наказание">
+                    </div>
+                    <div class="book-info">
+                        <div class="author">Фёдор Достоевский • 1866</div>
+                        <h3>Преступление и наказание</h3>
+                        <p class="desc">Глубокая психологическая история бедного студента Родиона Раскольникова, решившегося на роковой поступок.</p>
+                        <div class="book-footer">
+                            <span class="rating">★ 9.4</span>
+                            <span class="pages">672 стр.</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card">
+                    <div class="cover-box">
+                        <span class="origin-badge foreign">Иностранная</span>
+                        <img src="images/algernon.jpg" alt="Цветы для Элджернона">
+                    </div>
+                    <div class="book-info">
+                        <div class="author">Дэниел Киз • 1966</div>
+                        <h3>Цветы для Элджернона</h3>
+                        <p class="desc">Трогательная история Чарли Гордона, который после научного эксперимента становится гением, но открывает горькую правду о мире.</p>
+                        <div class="book-footer">
+                            <span class="rating">★ 9.4</span>
+                            <span class="pages">384 стр.</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ЖАНР 4: ТРИЛЛЕР -->
+        <section id="thriller" class="genre-section">
+            <h2 class="section-title">Триллер</h2>
+            <div class="books-grid">
+
+                <article class="book-card">
+                    <div class="cover-box">
+                        <span class="origin-badge ru">Русская</span>
+                        <img src="images/metro-2033.jpg" alt="Метро 2033">
+                    </div>
+                    <div class="book-info">
+                        <div class="author">Дмитрий Глуховский • 2005</div>
+                        <h3>Метро 2033</h3>
+                        <p class="desc">Выжившие после ядерной войны люди прячутся на станциях московского метро, где за каждым поворотом таится опасность.</p>
+                        <div class="book-footer">
+                            <span class="rating">★ 8.8</span>
+                            <span class="pages">384 стр.</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card">
+                    <div class="cover-box">
+                        <span class="origin-badge foreign">Иностранная</span>
+                        <img src="images/silent-patient.jpg" alt="Безмолвный пациент">
+                    </div>
+                    <div class="book-info">
+                        <div class="author">Алекс Михаэлидес • 2019</div>
+                        <h3>Безмолвный пациент</h3>
+                        <p class="desc">Известная художница застрелила мужа и замолчала навсегда. Психотерапевт пытается разгадать мотив ее молчания.</p>
+                        <div class="book-footer">
+                            <span class="rating">★ 8.6</span>
+                            <span class="pages">352 стр.</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ЖАНР 5: РОМАН -->
+        <section id="romance" class="genre-section">
+            <h2 class="section-title">Роман</h2>
+            <div class="books-grid">
+
+                <article class="book-card">
+                    <div class="cover-box">
+                        <span class="origin-badge ru">Русская</span>
+                        <img src="images/master-margarita.jpg" alt="Мастер и Маргарита">
+                    </div>
+                    <div class="book-info">
+                        <div class="author">Михаил Булгаков • 1967</div>
+                        <h3>Мастер и Маргарита</h3>
+                        <p class="desc">Мистическая история любви, творчества и визита Воланда со свитой в Москву 1930-х годов.</p>
+                        <div class="book-footer">
+                            <span class="rating">★ 9.5</span>
+                            <span class="pages">480 стр.</span>
+                        </div>
+                    </div>
+                </article>
+
+                                <article class="book-card">
+                    <div class="cover-box">
+                        <span class="origin-badge foreign">Иностранная</span>
+                        <img src="images/pride-prejudice.jpg" alt="Гордость и предубеждение">
+                    </div>
+                    <div class="book-info">
+                        <div class="author">Джейн Остин • 1813</div>
+                        <h3>Гордость и предубеждение</h3>
+                        <p class="desc">Остроумная история отношений гордого мистера Дарси и независимой Элизабет Беннет в старой Англии.</p>
+                        <div class="book-footer">
+                            <span class="rating">★ 9.2</span>
+                            <span class="pages">416 стр.</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
 
 </body>
 </html>

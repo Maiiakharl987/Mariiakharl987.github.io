@@ -1,59 +1,203 @@
+/* Базовые настройки */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
 body {
-  background-color: #FFEEEE;
-  font-family: Georgia, serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+    line-height: 1.5;
+    padding-bottom: 60px;
 }
 
-
-h1, h2 {
-  font-family: Arial, Helvetica, sans-serif;
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 
-
-h1 {
-  background-image: url("images/cat.png");
-  background-repeat: no-repeat;
-  background-position: left center;
-  min-height: 100px;
-  padding-left: 110px;
-  display: flex;
-  align-items: center;
+/* Шапка */
+.header {
+    background-color: #ffffff;
+    padding: 18px 0;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
-
-
-h2 {
-  color: #800000;
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
-
-.latin {
-  font-style: italic;
-  color: #800000;
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #1e293b;
 }
 
-
-p {
-  text-indent: 30px;
+.logo span {
+    color: #2563eb;
 }
 
-
-p.author {
-  font-style: italic;
-  text-indent: 0;
+.nav a {
+    color: #334155;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.2s;
 }
 
-
-p.quote {
-  background-color: #FEFEE2;
-  text-indent: 0;
-  width: 50%;
-  margin: 0 30px 10px 30px;
-  border: 1px dotted #000000;
-  padding: 10px;
+.nav a:hover {
+    color: #2563eb;
 }
 
-/* Пункт 11: красный цвет ссылок внутри абзаца author при наведении */
-p.author a:hover {
-  color: red;
+/* Главный баннер */
+.hero {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: #ffffff;
+    padding: 60px 0;
+    text-align: center;
+    border-bottom-left-radius: 28px;
+    border-bottom-right-radius: 28px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #dbeafe;
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 17px;
+}
+
+/* Разделы жанров */
+.genre-section {
+    margin-top: 50px;
+}
+
+.section-title {
+    font-size: 26px;
+    color: #1e293b;
+    margin-bottom: 22px;
+    padding-left: 14px;
+    border-left: 5px solid #2563eb;
+}
+
+/* Сетка книг */
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+}
+
+/* Карточка книги */
+.book-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.14);
+}
+
+.cover-box {
+    position: relative;
+    width: 150px;
+    min-width: 150px;
+    overflow: hidden;
+}
+
+.cover-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Бейдж: Русская или Иностранная */
+.origin-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 6px;
+    letter-spacing: 0.3px;
+}
+
+.origin-badge.ru {
+    background-color: #2563eb;
+}
+
+.origin-badge.foreign {
+    background-color: #7c3aed;
+}
+
+/* Описание книги */
+.book-info {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.author {
+    font-size: 12px;
+    font-weight: 600;
+    color: #2563eb;
+    margin-bottom: 6px;
+}
+
+.book-info h3 {
+    font-size: 18px;
+    color: #0f172a;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.desc {
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 14px;
+    flex-grow: 1;
+}
+
+/* Низ карточки */
+.book-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    border-top: 1px solid #f1f5f9;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.rating {
+    color: #eab308;
+}
+
+.pages {
+    color: #94a3b8;
+    font-weight: 500;
 }
