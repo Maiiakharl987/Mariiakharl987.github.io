@@ -3,234 +3,217 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BookVerse — Книги по жанрам</title>
+    <title>Библиотека книг по жанрам</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header class="header">
-        <div class="container header-content">
-            <div class="logo">Book<span>Verse</span></div>
-            <nav class="nav">
-                <a href="#detective">Детектив</a>
-                <a href="#comedy">Комедия</a>
-                <a href="#drama">Драма</a>
-                <a href="#thriller">Триллер</a>
-                <a href="#romance">Роман</a>
-            </nav>
-        </div>
-    </header>
-
-    <section class="hero">
-        <div class="container">
-            <h1>Литературный гид по жанрам</h1>
-            <p>Лучшие произведения русской и зарубежной литературы: по две культовые книги в каждом из пяти жанров.</p>
-        </div>
-    </section>
-
     <main class="container">
 
-        <!-- ЖАНР 1: ДЕТЕКТИВ -->
+        <!-- 1. Фантастика -->
+        <section id="fantasy" class="genre-section">
+            <div class="section-header">
+                <div class="section-nav">
+                    <a href="#" class="back-btn">← К жанрам</a>
+                    <a href="#detective" class="next-btn">Детективы →</a>
+                </div>
+                <h2>Фантастика</h2>
+            </div>
+            <div class="books-grid">
+                <article class="book-card">
+                    <img src="images/picnic.jpg" alt="Пикник на обочине" class="book-cover">
+                    <span class="badge ru">Русская литература</span>
+                    <h3>Пикник на обочине</h3>
+                    <p class="author">Аркадий и Борис Стругацкие</p>
+                    <p class="summary">После загадочного «Посещения» инопланетян на Земле образовались опасные Зоны, полные смертельных аномалий и таинственных артефактов. Опытный сталкер Рэдрик Шухарт нелегально проникает за периметр, рискуя жизнью ради добычи и обеспечения своей семьи. Со временем он понимает, что находки пришельцев меняют не только науку, но и саму природу человека. Главной целью героя становится легендарный Золотой Шар, способный исполнить самое сокровенное желание.</p>
+                </article>
+                <article class="book-card">
+                    <img src="images/dune.jpg" alt="Дюна" class="book-cover">
+                    <span class="badge foreign">Зарубежная литература</span>
+                    <h3>Дюна</h3>
+                    <p class="author">Фрэнк Герберт</p>
+                    <p class="summary">В далеком будущем благородный дом Атрейдесов получает в управление пустынную планету Арракис. Это единственное место во Вселенной, где добывают бесценное вещество «пряность», необходимое для межзвездных перелетов. В результате коварного заговора семья молодого Пола Атрейдеса погибает, а сам он вынужден бежать в безжизненную пустыню. Там юноша обретает союзников среди коренного народа фрименов и становится лидером, способным изменить судьбу всей галактики.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 2. Детективы -->
         <section id="detective" class="genre-section">
-            <h2 class="section-title">Детектив</h2>
+            <div class="section-header">
+                <div class="section-nav">
+                    <a href="#" class="back-btn">← К жанрам</a>
+                    <a href="#classic" class="next-btn">Классика →</a>
+                </div>
+                <h2>Детективы</h2>
+            </div>
             <div class="books-grid">
-
                 <article class="book-card">
-                    <div class="cover-box">
-                        <span class="origin-badge ru">Русская</span>
-                        <img src="images/azazel.jpg" alt="Азазель">
-                    </div>
-                    <div class="book-info">
-                        <div class="author">Борис Акунин • 1998</div>
-                        <h3>Азазель</h3>
-                        <p class="desc">Юный чиновник Эраст Фандорин расследует загадочное самоубийство богатого студента в Москве 1876 года.</p>
-                        <div class="book-footer">
-                            <span class="rating">★ 8.7</span>
-                            <span class="pages">256 стр.</span>
-                        </div>
-                    </div>
+                    <img src="images/azazel.jpg" alt="Азазель" class="book-cover">
+                    <span class="badge ru">Русская литература</span>
+                    <h3>Азазель</h3>
+                    <p class="author">Борис Акунин</p>
+                    <p class="summary">Москва, 1876 год. Юный коллежский регистратор сыскного управления Эраст Фандорин берется за расследование странного публичного самоубийства богатого студента. Казалось бы, заурядное дело внезапно обрастает загадочными смертями и таинственными уликами. Нити расследования выводят начинающего сыщика на след могущественной подпольной организации «Азазель». Чтобы раскрыть глобальный заговор, герою придется проявить незаурядный ум и столкнуться с безжалостными врагами.</p>
                 </article>
-
                 <article class="book-card">
-                    <div class="cover-box">
-                        <span class="origin-badge foreign">Иностранная</span>
-                        <img src="images/orient-express.jpg" alt="Убийство в Восточном экспрессе">
-                    </div>
-                    <div class="book-info">
-                        <div class="author">Агата Кристи • 1934</div>
-                        <h3>Убийство в Восточном экспрессе</h3>
-                        <p class="desc">Знаменитый сыщик Эркюль Пуаро расследует убийство в поезде, застрявшем в снегах, где под подозрением каждый пассажир.</p>
-                        <div class="book-footer">
-                            <span class="rating">★ 9.1</span>
-                            <span class="pages">320 стр.</span>
-                        </div>
-                    </div>
+                    <img src="images/ten.jpg" alt="Десять негритят" class="book-cover">
+                    <span class="badge foreign">Зарубежная литература</span>
+                    <h3>Десять негритят (И никого не стало)</h3>
+                    <p class="author">Агата Кристи</p>
+                    <p class="summary">Десять совершенно незнакомых друг с другом людей приезжают по приглашению таинственных хозяев на уединенный скалистый остров. В первый же вечер голос с граммофонной пластинки обвиняет каждого из гостей в прошлых преступлениях, оставшихся безнаказанными. Отрезанные от большой земли сильным штормом, люди начинают погибать один за другим при загадочных обстоятельствах. Каждое убийство в точности повторяет сюжет старинной детской считалки, а с каждой смертью со стола исчезает одна фарфоровая фигурка.</p>
                 </article>
-
             </div>
         </section>
 
-        <!-- ЖАНР 2: КОМЕДИЯ -->
-        <section id="comedy" class="genre-section">
-            <h2 class="section-title">Комедия</h2>
+        <!-- 3. Классика -->
+        <section id="classic" class="genre-section">
+            <div class="section-header">
+                <div class="section-nav">
+                    <a href="#" class="back-btn">← К жанрам</a>
+                    <a href="#high-fantasy" class="next-btn">Фэнтези →</a>
+                </div>
+                <h2>Классическая литература</h2>
+            </div>
             <div class="books-grid">
-
                 <article class="book-card">
-                    <div class="cover-box">
-                        <span class="origin-badge ru">Русская</span>
-                        <img src="images/twelve-chairs.jpg" alt="Двенадцать стульев">
-                    </div>
-                    <div class="book-info">
-                        <div class="author">И. Ильф, Е. Петров • 1928</div>
-                        <h3>Двенадцать стульев</h3>
-                        <p class="desc">Авантюрист Остап Бендер и бывший предводитель дворянства отправляются на поиски фамильных бриллиантов.</p>
-                        <div class="book-footer">
-                            <span class="rating">★ 9.3</span>
-                            <span class="pages">416 стр.</span>
-                        </div>
-                    </div>
+                    <img src="images/master.jpg" alt="Мастер и Маргарита" class="book-cover">
+                    <span class="badge ru">Русская литература</span>
+                    <h3>Мастер и Маргарита</h3>
+                    <p class="author">Михаил Булгаков</p>
+                    <p class="summary">В Москву 1930-х годов прибывает сам сатана под именем иностранного профессора Воланда со своей колоритной свитой. Его визит оборачивается чередой мистических и сатирических происшествий, обнажающих человеческие пороки и жадность. Параллельно в романе разворачивается трагическая история любви опального писателя Мастера и самоотверженной Маргариты, готовой на сделку с нечистой силой ради спасения возлюбленного. Сюжет переплетается с библейской историей о Понтии Пилате и Иешуа, поднимая вечные вопросы добра, зла и милосердия.</p>
                 </article>
-
                 <article class="book-card">
-                    <div class="cover-box">
-                        <span class="origin-badge foreign">Иностранная</span>
-                        <img src="images/hitchhiker.jpg" alt="Автостопом по галактике">
-                    </div>
-                    <div class="book-info">
-                        <div class="author">Дуглас Адамс • 1979</div>
-                        <h3>Автостопом по галактике</h3>
-                        <p class="desc">Абсурдные и смешные космические приключения землянина Артура Дента после того, как Землю снесли ради космической трассы.</p>
-                        <div class="book-footer">
-                            <span class="rating">★ 8.9</span>
-                            <span class="pages">352 стр.</span>
-                        </div>
-                    </div>
+                    <img src="images/gatsby.jpg" alt="Великий Гэтсби" class="book-cover">
+                    <span class="badge foreign">Зарубежная литература</span>
+                    <h3>Великий Гэтсби</h3>
+                    <p class="author">Фрэнсис Скотт Фицджеральд</p>
+                    <p class="summary">Действие разворачивается в Америке «ревущих двадцатых», в эпоху джаза, сухого закона и бурного экономического подъема. Загадочный миллионер Джей Гэтсби каждую неделю устраивает в своем роскошном особняке на Лонг-Айленде шумные вечеринки для всей светской публики. Однако за блеском богатства и джаза скрывается единственная цель — привлечь внимание Дейзи Бьюкенен, его давней возлюбленной. История рассказывает о крушении американской мечты и о том, к чему приводит слепая одержимость прошлым.</p>
                 </article>
-
             </div>
         </section>
 
-        <!-- ЖАНР 3: ДРАМА -->
-        <section id="drama" class="genre-section">
-            <h2 class="section-title">Драма</h2>
+        <!-- 4. Фэнтези -->
+        <section id="high-fantasy" class="genre-section">
+            <div class="section-header">
+                <div class="section-nav">
+                    <a href="#" class="back-btn">← К жанрам</a>
+                    <a href="#adventure" class="next-btn">Приключения →</a>
+                </div>
+                <h2>Фэнтези</h2>
+            </div>
             <div class="books-grid">
-
                 <article class="book-card">
-                    <div class="cover-box">
-                        <span class="origin-badge ru">Русская</span>
-                        <img src="images/crime-punishment.jpg" alt="Преступление и наказание">
-                    </div>
-                    <div class="book-info">
-                        <div class="author">Фёдор Достоевский • 1866</div>
-                        <h3>Преступление и наказание</h3>
-                        <p class="desc">Глубокая психологическая история бедного студента Родиона Раскольникова, решившегося на роковой поступок.</p>
-                        <div class="book-footer">
-                            <span class="rating">★ 9.4</span>
-                            <span class="pages">672 стр.</span>
-                        </div>
-                    </div>
+                    <img src="images/volkodav.jpg" alt="Волкодав" class="book-cover">
+                    <span class="badge ru">Русская литература</span>
+                    <h3>Волкодав</h3>
+                    <p class="author">Мария Семёнова</p>
+                    <p class="summary">Волкодав — последний воин из истребленного рода Серых Псов, чудом выживший после многолетней каторги в Самоцветных горах. Вырвавшись на свободу, он мстит заклятому врагу за гибель своего племени и отправляется странствовать по суровому миру. На пути героя встречаются верные спутники, коварные разбойники и могущественные жрецы. Защищая слабых и невинных, суровый воин постепенно учится заново доверять людям и находит истинный смысл жизни.</p>
                 </article>
-
                 <article class="book-card">
-                    <div class="cover-box">
-                        <span class="origin-badge foreign">Иностранная</span>
-                        <img src="images/algernon.jpg" alt="Цветы для Элджернона">
-                    </div>
-                    <div class="book-info">
-                        <div class="author">Дэниел Киз • 1966</div>
-                        <h3>Цветы для Элджернона</h3>
-                        <p class="desc">Трогательная история Чарли Гордона, который после научного эксперимента становится гением, но открывает горькую правду о мире.</p>
-                        <div class="book-footer">
-                            <span class="rating">★ 9.4</span>
-                            <span class="pages">384 стр.</span>
-                        </div>
-                    </div>
+                    <img src="images/lotr.jpg" alt="Властелин колец" class="book-cover">
+                    <span class="badge foreign">Зарубежная литература</span>
+                    <h3>Властелин колец</h3>
+                    <p class="author">Джон Р. Р. Толкин</p>
+                    <p class="summary">Спокойная жизнь хоббита Фродо Бэггинса рушится, когда он узнает, что унаследованное им золотое кольцо является главным оружием темного властелина Саурона. Чтобы спасти Средиземье от порабощения, Фродо должен отнести артефакт в самое сердце вражеских земель и бросить в пламя Роковой горы. В опасное путешествие с ним отправляется Братство Кольца, объединившее людей, эльфов, гномов и хоббитов. Героям предстоит пройти через предательства, великие битвы и тяжелейшие испытания духа.</p>
                 </article>
-
+            </div>
+        </section>
+         <!-- 5. Приключения -->
+        <section id="adventure" class="genre-section">
+            <div class="section-header">
+                <div class="section-nav">
+                    <a href="#" class="back-btn">← К жанрам</a>
+                    <a href="#horror" class="next-btn">Ужасы и мистика →</a>
+                </div>
+                <h2>Приключения</h2>
+            </div>
+            <div class="books-grid">
+                <article class="book-card">
+                    <img src="images/captains.jpg" alt="Два капитана" class="book-cover">
+                    <span class="badge ru">Русская литература</span>
+                    <h3>Два капитана</h3>
+                    <p class="author">Вениамин Каверин</p>
+                    <p class="summary">В детстве немой мальчик Саня Григорьев случайно находит сумку погибшего почтальона с письмами пропавшей полярной экспедиции капитана Татаринова. Эта находка определяет всю его дальнейшую жизнь и заставляет выбрать профессию полярного летчика. Повзрослев, Саня влюбляется в дочь того самого капитана и сталкивается с интригами людей, виновных в гибели экспедиции. Пройдя через суровые испытания Севера и Великую Отечественную войну, герой остается верен своему девизу: «Бороться и искать, найти и не сдаваться».</p>
+                </article>
+                <article class="book-card">
+                    <img src="images/montecristo.jpg" alt="Граф Монте-Кристо" class="book-cover">
+                    <span class="badge foreign">Зарубежная литература</span>
+                    <h3>Граф Монте-Кристо</h3>
+                    <p class="author">Александр Дюма</p>
+                    <p class="summary">Молодой и успешный моряк Эдмон Дантес накануне собственной свадьбы становится жертвой зависти и ложного доноса. Без суда и следствия его заключают в мрачный островной замок Иф, где он проводит долгие четырнадцать лет. Познакомившись в тюрьме с мудрым аббатом Фариа, Эдмон получает знания и узнает тайну несметных сокровищ острова Монте-Кристо. Совершив дерзкий побег и обретя баснословное богатство, он возвращается в Париж под именем загадочного графа, чтобы свершить возмездие.</p>
+                </article>
             </div>
         </section>
 
-        <!-- ЖАНР 4: ТРИЛЛЕР -->
-        <section id="thriller" class="genre-section">
-            <h2 class="section-title">Триллер</h2>
+        <!-- 6. Ужасы и мистика -->
+        <section id="horror" class="genre-section">
+            <div class="section-header">
+                <div class="section-nav">
+                    <a href="#" class="back-btn">← К жанрам</a>
+                    <a href="#romance" class="next-btn">Романы о любви →</a>
+                </div>
+                <h2>Ужасы и мистика</h2>
+            </div>
             <div class="books-grid">
-
                 <article class="book-card">
-                    <div class="cover-box">
-                        <span class="origin-badge ru">Русская</span>
-                        <img src="images/metro-2033.jpg" alt="Метро 2033">
-                    </div>
-                    <div class="book-info">
-                        <div class="author">Дмитрий Глуховский • 2005</div>
-                        <h3>Метро 2033</h3>
-                        <p class="desc">Выжившие после ядерной войны люди прячутся на станциях московского метро, где за каждым поворотом таится опасность.</p>
-                        <div class="book-footer">
-                            <span class="rating">★ 8.8</span>
-                            <span class="pages">384 стр.</span>
-                        </div>
-                    </div>
+                    <img src="images/viy.jpg" alt="Вий" class="book-cover">
+                    <span class="badge ru">Русская литература</span>
+                    <h3>Вий</h3>
+                    <p class="author">Николай Гоголь</p>
+                    <p class="summary">Киевский студент-философ Хома Брут во время ночлега на хуторе сталкивается со старухой-ведьмой и случайно забивает ее до смерти. Вскоре бурсака вызывают в богатое село отпевать умершую красавицу-панночку, в которой он с ужасом узнает ту самую колдунью. По ее предсмертной воле Хома должен три ночи подряд читать молитвы в запертой старинной церкви. С каждой ночью нечистая сила становится все страшнее, а в финале на помощь ведьме приходит жуткий дух Вий.</p>
                 </article>
-
                 <article class="book-card">
-                    <div class="cover-box">
-                        <span class="origin-badge foreign">Иностранная</span>
-                        <img src="images/silent-patient.jpg" alt="Безмолвный пациент">
-                    </div>
-                    <div class="book-info">
-                        <div class="author">Алекс Михаэлидес • 2019</div>
-                        <h3>Безмолвный пациент</h3>
-                        <p class="desc">Известная художница застрелила мужа и замолчала навсегда. Психотерапевт пытается разгадать мотив ее молчания.</p>
-                        <div class="book-footer">
-                            <span class="rating">★ 8.6</span>
-                            <span class="pages">352 стр.</span>
-                        </div>
-                    </div>
+                    <img src="images/shining.jpg" alt="Сияние" class="book-cover">
+                    <span class="badge foreign">Зарубежная литература</span>
+                    <h3>Сияние</h3>
+                    <p class="author">Стивен Кинг</p>
+                    <p class="summary">Бывший учитель и начинающий писатель Джек Торранс устраивается зимним смотрителем в огромный горный отель «Оверлук». Он надеется, что тишина и уединение помогут ему наладить отношения с женой и сыном Дэнни, а также дописать пьесу. Однако отель, отрезанный от цивилизации снежными заносами, хранит мрачную историю прошлых убийств и самоубийств. Зловещие силы здания начинают воздействовать на разум Джека, а маленький Дэнни, обладающий даром телепатии, первым чувствует смертельную угрозу.</p>
                 </article>
-
             </div>
         </section>
 
-        <!-- ЖАНР 5: РОМАН -->
+        <!-- 7. Романы о любви -->
         <section id="romance" class="genre-section">
-            <h2 class="section-title">Роман</h2>
+            <div class="section-header">
+                <div class="section-nav">
+                    <a href="#" class="back-btn">← К жанрам</a>
+                    <a href="#fantasy" class="next-btn">Фантастика →</a>
+                </div>
+                <h2>Романы о любви</h2>
+            </div>
             <div class="books-grid">
-
                 <article class="book-card">
-                    <div class="cover-box">
-                        <span class="origin-badge ru">Русская</span>
-                        <img src="images/master-margarita.jpg" alt="Мастер и Маргарита">
-                    </div>
-                    <div class="book-info">
-                        <div class="author">Михаил Булгаков • 1967</div>
-                        <h3>Мастер и Маргарита</h3>
-                        <p class="desc">Мистическая история любви, творчества и визита Воланда со свитой в Москву 1930-х годов.</p>
-                        <div class="book-footer">
-                            <span class="rating">★ 9.5</span>
-                            <span class="pages">480 стр.</span>
-                        </div>
-                    </div>
+                    <img src="images/bracelet.jpg" alt="Гранатовый браслет" class="book-cover">
+                    <span class="badge ru">Русская литература</span>
+                    <h3>Гранатовый браслет</h3>
+                    <p class="author">Александр Куприн</p>
+                    <p class="summary">Мелкий чиновник Георгий Желтков на протяжении восьми лет тайно и безответно влюблен в замужнюю княгиню Веру Шеину. В день ее именин он решается отправить ей скромную семейную реликвию — позолоченный браслет, украшенный редкими красными гранатами. Родственники княгини требуют от Желткова навсегда прекратить переписку и покинуть город, что приводит к трагической развязке. Только после смерти влюбленного Вера осознает, что в ее жизни произошло величайшее чувство, о котором мечтает каждая женщина.</p>
                 </article>
-
-                                <article class="book-card">
-                    <div class="cover-box">
-                        <span class="origin-badge foreign">Иностранная</span>
-                        <img src="images/pride-prejudice.jpg" alt="Гордость и предубеждение">
-                    </div>
-                    <div class="book-info">
-                        <div class="author">Джейн Остин • 1813</div>
-                        <h3>Гордость и предубеждение</h3>
-                        <p class="desc">Остроумная история отношений гордого мистера Дарси и независимой Элизабет Беннет в старой Англии.</p>
-                        <div class="book-footer">
-                            <span class="rating">★ 9.2</span>
-                            <span class="pages">416 стр.</span>
-                        </div>
-                    </div>
+                <article class="book-card">
+                    <img src="images/pride.jpg" alt="Гордость и предубеждение" class="book-cover">
+                    <span class="badge foreign">Зарубежная литература</span>
+                    <h3>Гордость и предубеждение</h3>
+                    <p class="author">Джейн Остин</p>
+                    <p class="summary">В провинциальном английском семействе Беннет пять дочерей, и главная забота их матери — выгодно выдать девушек замуж. По соседству поселяется богатый и обаятельный мистер Бингли вместе со своим надменным и замкнутым другом мистером Дарси. Остроумная Элизабет Беннет сразу же проникается к Дарси неприязнью из-за его высокомерия и нелестных отзывов о ее семье. Однако череда жизненных событий заставляет обоих героев пересмотреть свои взгляды и преодолеть собственные гордость и предубеждения.</p>
                 </article>
-
             </div>
         </section>
+
+        <!-- Главное меню -->
+        <div class="welcome-screen">
+            <div class="welcome-box">
+                <h1>Добро пожаловать в библиотеку!</h1>
+                <p>Выберите жанр, чтобы открыть подборку книг:</p>
+                <nav class="big-menu">
+                    <a href="#fantasy">Фантастика</a>
+                    <a href="#detective">Детективы</a>
+                    <a href="#classic">Классика</a>
+                    <a href="#high-fantasy">Фэнтези</a>
+                    <a href="#adventure">Приключения</a>
+                    <a href="#horror">Ужасы и мистика</a>
+                    <a href="#romance" class="center-last">Романы о любви</a>
+                </nav>
+            </div>
+        </div>
 
     </main>
-
 </body>
 </html>

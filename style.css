@@ -1,5 +1,4 @@
-/* Базовые настройки */
-* {
+﻿* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -7,197 +6,263 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f8fafc;
-    color: #0f172a;
-    line-height: 1.5;
-    padding-bottom: 60px;
+    background-color: #f0f4f8;
+    color: #1e293b;
+    line-height: 1.65;
+    min-height: 100vh;
 }
 
 .container {
-    max-width: 1100px;
+    max-width: 1060px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 24px;
 }
 
-/* Шапка */
-.header {
-    background-color: #ffffff;
-    padding: 18px 0;
-    border-bottom: 1px solid #e2e8f0;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
+/* --- СТАРТОВЫЙ ЭКРАН --- */
 
-.header-content {
+.welcome-screen {
+    min-height: 100vh;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
+    padding: 40px 0;
 }
 
-.logo {
-    font-size: 26px;
-    font-weight: 800;
-    color: #1e293b;
-}
-
-.logo span {
-    color: #2563eb;
-}
-
-.nav a {
-    color: #334155;
-    text-decoration: none;
-    margin-left: 20px;
-    font-weight: 600;
-    font-size: 15px;
-    transition: color 0.2s;
-}
-
-.nav a:hover {
-    color: #2563eb;
-}
-
-/* Главный баннер */
-.hero {
-    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
-    color: #ffffff;
-    padding: 60px 0;
+.welcome-box {
+    background-color: #ffffff;
+    padding: 55px 45px;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
     text-align: center;
-    border-bottom-left-radius: 28px;
-    border-bottom-right-radius: 28px;
+    width: 100%;
+    max-width: 900px;
 }
 
-.hero h1 {
+.welcome-box h1 {
+    font-family: Georgia, 'Times New Roman', serif;
     font-size: 36px;
+    font-weight: 700;
+    color: #0f172a;
     margin-bottom: 12px;
 }
 
-.hero p {
-    color: #dbeafe;
-    max-width: 600px;
-    margin: 0 auto;
-    font-size: 17px;
+.welcome-box p {
+    font-size: 18px;
+    color: #64748b;
+    margin-bottom: 38px;
 }
 
-/* Разделы жанров */
-.genre-section {
-    margin-top: 50px;
-}
-
-.section-title {
-    font-size: 26px;
-    color: #1e293b;
-    margin-bottom: 22px;
-    padding-left: 14px;
-    border-left: 5px solid #2563eb;
-}
-
-/* Сетка книг */
-.books-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-    gap: 24px;
-}
-
-/* Карточка книги */
-.book-card {
-    background-color: #ffffff;
-    border-radius: 16px;
-    overflow: hidden;
+/* Сетка кнопок меню в 3 колонки (работает во всех браузерах) */
+.big-menu {
     display: flex;
-    border: 1px solid #e2e8f0;
-    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
 }
 
-.book-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.14);
+.big-menu a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    min-width: 220px;
+    padding: 22px 16px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #2563eb;
+    text-decoration: none;
+    border-radius: 14px;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.22);
+    transition: all 0.25s ease;
 }
 
-.cover-box {
-    position: relative;
-    width: 150px;
-    min-width: 150px;
-    overflow: hidden;
+.big-menu a:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.35);
 }
 
-.cover-box img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+@media (max-width: 720px) {
+    .big-menu a {
+        width: 100%;
+    }
+}
+
+/* --- ЛОГИКА ПЕРЕКЛЮЧЕНИЯ РАЗДЕЛОВ --- */
+
+.genre-section {
+    display: none;
+    padding: 45px 0 70px;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.genre-section:target {
     display: block;
 }
 
-/* Бейдж: Русская или Иностранная */
-.origin-badge {
-    position: absolute;
-    top: 10px;
-    left: 10px;
-    color: #ffffff;
-    font-size: 11px;
-    font-weight: 700;
-    padding: 4px 9px;
-    border-radius: 6px;
-    letter-spacing: 0.3px;
+.genre-section:target ~ .welcome-screen {
+    display: none;
 }
 
-.origin-badge.ru {
-    background-color: #2563eb;
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
-.origin-badge.foreign {
-    background-color: #7c3aed;
-}
+/* --- ШАПКА ОТКРЫТОГО ЖАНРА И КНОПКИ ПО КРАЯМ --- */
 
-/* Описание книги */
-.book-info {
-    padding: 18px;
+.section-header {
     display: flex;
     flex-direction: column;
-    flex-grow: 1;
+    align-items: center;
+    margin-bottom: 40px;
 }
 
-.author {
-    font-size: 12px;
-    font-weight: 600;
-    color: #2563eb;
-    margin-bottom: 6px;
-}
-
-.book-info h3 {
-    font-size: 18px;
-    color: #0f172a;
-    margin-bottom: 8px;
-    line-height: 1.3;
-}
-
-.desc {
-    font-size: 13px;
-    color: #475569;
-    margin-bottom: 14px;
-    flex-grow: 1;
-}
-
-/* Низ карточки */
-.book-footer {
+/* Разводим кнопки навигации в стороны */
+.section-nav {
+    width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 10px;
-    border-top: 1px solid #f1f5f9;
-    font-size: 13px;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding: 0 10px;
+}
+
+.back-btn,
+.next-btn {
+    display: inline-block;
+    padding: 11px 22px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.25s ease;
+}
+
+.back-btn {
+    background-color: #ffffff;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+.back-btn:hover {
+    background-color: #f8fafc;
+    color: #0f172a;
+    border-color: #94a3b8;
+    transform: translateX(-3px);
+}
+
+.next-btn {
+    background-color: #2563eb;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.next-btn:hover {
+    background-color: #1d4ed8;
+    transform: translateX(3px);
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
+}
+
+.section-header h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 36px;
+    color: #0f172a;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+/* --- КАРТОЧКИ КНИГ --- */
+
+.books-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.book-card {
+    background-color: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    width: 47%;
+    min-width: 300px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(15, 23, 42, 0.12);
+}
+
+@media (max-width: 720px) {
+    .book-card {
+        width: 100%;
+    }
+}
+
+/* Оформление обложек */
+.book-cover {
+    width: auto;
+    max-width: 100%;
+    height: 290px;
+    border-radius: 10px;
+    margin: 0 auto 22px;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.15);
+    display: block;
+}
+
+/* Бейджи категорий */
+.badge {
+    display: inline-block;
+    font-size: 11px;
     font-weight: 700;
+    letter-spacing: 0.8px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+    text-transform: uppercase;
 }
 
-.rating {
-    color: #eab308;
+.badge.ru {
+    background-color: #dbeafe;
+    color: #1d4ed8;
 }
 
-.pages {
-    color: #94a3b8;
-    font-weight: 500;
+.badge.foreign {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.book-card h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 24px;
+    margin-bottom: 6px;
+    color: #0f172a;
+}
+
+.author {
+    font-style: italic;
+    color: #64748b;
+    margin-bottom: 16px;
+    font-size: 15px;
+}
+
+.summary {
+    font-size: 15px;
+    color: #334155;
+    line-height: 1.7;
 }
